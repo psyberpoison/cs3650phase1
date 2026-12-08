@@ -3,7 +3,10 @@
 ## Phase 3
 - [Verification Report (PDF)](phase3_prototype/Phase3_Verification_Report.pdf)
 - [Usability test results (Excel)](phase3_prototype/Phase3_Usability_Results.xlsx)
-
+## Final Presentation
+- [Slide deck (PowerPoint)](FinalPresentation.pptx)
+- [Slide deck with speaker notes (PDF)](Final_Presentation_With_Notes.pdf)
+- [Elevator pitch video (54 s)](Presentation_Video.mp4)
 
 Looking back across the full semester lifecycle (from contextual observation and card sorting to WCAG auditing and SUS benchmarking) which HCI research method surprised you the most in how it reshaped your final interface, and why?
 
